@@ -5,3 +5,11 @@ function morning(){
 }
 
 morning();
+
+
+function goodAfternoon(){
+
+    console.log(" Good After Dear");
+}
+
+goodAfternoon();
